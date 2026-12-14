@@ -1,0 +1,6 @@
+{
+  "name": "ব্যবসা হিসাব",
+  "description": "আপনার ব্যবসার সম্পূর্ণ হিসাব, এক অ্যাপেই। সম্পূর্ণ ব্যবসায়িক হিসাব, বিক্রয়, ক্রয়, স্টক, লেজার, রিপোর্ট ও AI মিডিয়া স্টুডিও।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
